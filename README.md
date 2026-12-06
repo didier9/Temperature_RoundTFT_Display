@@ -16,7 +16,7 @@ and display on a round TFT LCD with 240x240 resolution
 
 ### Contributions
 
-CG901 library from Adafruit
+CG9A01 library from Adafruit
 
 ### Useful documentation
 
