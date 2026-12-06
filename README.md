@@ -14,6 +14,10 @@ and display on a round TFT LCD with 240x240 resolution
 | DC     | 9       | 9        |
 | CS     | 10      | 10       |
 
+### Contributions
+
+CG901 library from Adafruit
+
 ### Useful documentation
 
 [Breakout Board](https://www.buydisplay.com/1-28-inch-tft-ips-lcd-display-module-240x240-spi-for-arduino-raspberry-pi) - 
